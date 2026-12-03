@@ -8,7 +8,7 @@ For now, add only foundational knowledge: basic meanings and how things work. Le
 ✅ means a basic explanation exists at the linked location, even inside a broader note. It does not mean the topic is complete or has been learned.
 
 - ✅ [Brokers](../../7.%20Financial%20Markets/1.%20Market%20Mechanics.md#brokers-and-commissions)
-- ✅ [bullish or bearish meaning](../../7.%20Financial%20Markets/1.%20Market%20Mechanics.md#bullish-and-bearish). Never fully understood this either.
+- ✅ [bullish or bearish meaning](../../7.%20Financial%20Markets/5.%20Market%20Trends%20and%20Sentiment.md#market-sentiment). Never fully understood this either.
 - ✅ [Commission](../../7.%20Financial%20Markets/1.%20Market%20Mechanics.md#brokers-and-commissions)
 - ✅ [Derivative](../../6.%20Financial%20Instruments/2.%20Derivatives/0.%20Derivatives.md)
 - ✅ [Equity](../../6.%20Financial%20Instruments/1.%20Non-Derivative%20Instruments/5.%20Equity%20and%20Investment%20Fund%20Shares/0.%20Equity%20and%20Investment%20Fund%20Shares.md#equity)
